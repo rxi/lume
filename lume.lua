@@ -650,7 +650,10 @@ end
 function lume.format(str, vars)
   if not vars then return str end
   local f = function(x)
-    return tostring(vars[x] or vars[tonumber(x)] or "{" .. x .. "}")
+    local value = vars[x]
+    if value == nil then value = vars[tonumber(x)] end
+    if value == nil then return "{" .. x .. "}" end
+    return tostring(value)
   end
   return (str:gsub("{(.-)}", f))
 end

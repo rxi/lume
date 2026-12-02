@@ -546,6 +546,8 @@ tests["lume.format"] = function()
   testeq( lume.format("{1} idx {2}", {"an", "test"}), "an idx test"       )
   testeq( lume.format("bad idx {-1}", {"x"}),         "bad idx {-1}"      )
   testeq( lume.format("empty {}", {"idx"}),           "empty {}"          )
+  testeq( lume.format("{flag} {1}", {false, flag = false}), "false false" )
+  testeq( lume.format("{1}", {true, ["1"] = false}), "false" )
 end
 
 -- lume.trace
