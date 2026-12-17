@@ -493,3 +493,8 @@ lume.count(t, { age = 10 }) -- returns 2
 
 This library is free software; you can redistribute it and/or modify it under
 the terms of the MIT license. See [LICENSE](LICENSE) for details.
+
+## See also
+
+[Lua Virtualizer](https://www.pelock.com/products/lua-virtualizer) — commercial Lua/Luau virtualizer with GUI, CLI, and API.
+
